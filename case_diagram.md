@@ -22,7 +22,8 @@ _The main stream of events:_
 
 4. The use case completes successfully
 
-Prerequisites
+_Prerequisites_
 Missing.
-Postconditions
+
+_Postconditions_
 Missing.
