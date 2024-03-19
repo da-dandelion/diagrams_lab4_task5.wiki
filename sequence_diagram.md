@@ -1,4 +1,5 @@
-![sequence_diagram drawio](https://github.com/da-dandelion/diagrams_lab4_task5/assets/137822028/b360ec70-2d49-496d-9331-f3f6265ccd1c)
+
+![sequence_diagram drawio (1)](https://github.com/da-dandelion/diagrams_lab4_task5/assets/137822028/c7ad6b62-fc68-493b-aab0-8c1573f55aff)
 
 Sequence diagrams show the order of messages that are passed between elements of a system to complete a particular task or use case. The events that cross system boundaries are used by objects and people (actors) to complete their processes. Also known as system sequence diagrams, they are one of the main types of UML diagrams. They are used to plan the development or extension of a software product and complement UML class diagrams, showing which class data is passed between which elements.
 
